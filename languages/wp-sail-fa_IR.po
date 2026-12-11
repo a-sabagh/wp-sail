@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Sail plugin boilerplate 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-02 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wp-sail\n"
+"PO-Revision-Date: 2026-08-02 00:00+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fa\n"
+
+#. Plugin Name of the plugin
+msgid "WP Sail plugin boilerplate"
+msgstr ""
+
+#. translators: %s: Method name.
+#: src/Database/Builder.php
+#, php-format
+msgid "Method %s does not exist."
+msgstr "متد %s وجود ندارد."
+
+#. translators: 1: Sanitizer type. 2: Sanitizer class name.
+#: src/Utility/Sanitize.php
+#, php-format
+msgid "sanitize type %1$s is undefined on %2$s"
+msgstr "نوع پاک‌سازی %1$s روی %2$s تعریف نشده است"
+
+#: ../resources/views/404.php:20 ../resources/views/404.php:44
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+#: ../resources/views/404.php:49 ../resources/views/500.php:63
+msgid "Go to homepage"
+msgstr "رفتن به صفحه اصلی"
+
+#: ../resources/views/500.php:25 ../resources/views/500.php:55
+msgid "Something went wrong"
+msgstr "خطایی رخ داد"
+
+#: ../resources/views/500.php:57
+msgid "The server could not complete your request. Please try again."
+msgstr "سرور نتوانست درخواست شما را کامل کند. لطفاً دوباره تلاش کنید."
+
+#: ../src/Http/Exception/MethodNotAllowedHttpException.php:23
+#, php-format
+msgid "Method not allowed \"%1$s/%2$s/%3$s\"."
+msgstr "این متد مجاز نیست: «%1$s/%2$s/%3$s»."
+
+#: ../src/Http/Exception/RouteNotFoundException.php:19
+#, php-format
+msgid "No route matches \"%1$s/%2$s/%3$s\"."
+msgstr "هیچ مسیری با «%1$s/%2$s/%3$s» مطابقت ندارد."
+
+#: ../src/Http/Kernel.php:132
+#, php-format
+msgid "Route endpoint \"%s\" must define a controller namespace."
+msgstr "نقطه‌پایانی مسیر «%s» باید فضای‌نام کنترلر را تعریف کند."
+
+#: ../src/Http/Kernel.php:261
+#, php-format
+msgid "Route action %1$s::%2$s() must return %3$s; %4$s returned."
+msgstr "اکشن مسیر %1$s::%2$s() باید %3$s برگرداند؛ %4$s برگردانده شد."

@@ -23,3 +23,39 @@ msgstr ""
 #, php-format
 msgid "sanitize type %1$s is undefined on %2$s"
 msgstr ""
+
+#: ../resources/views/404.php:20 ../resources/views/404.php:44
+msgid "Page not found"
+msgstr ""
+
+#: ../resources/views/404.php:49 ../resources/views/500.php:63
+msgid "Go to homepage"
+msgstr ""
+
+#: ../resources/views/500.php:25 ../resources/views/500.php:55
+msgid "Something went wrong"
+msgstr ""
+
+#: ../resources/views/500.php:57
+msgid "The server could not complete your request. Please try again."
+msgstr ""
+
+#: ../src/Http/Exception/MethodNotAllowedHttpException.php:23
+#, php-format
+msgid "Method not allowed \"%1$s/%2$s/%3$s\"."
+msgstr ""
+
+#: ../src/Http/Exception/RouteNotFoundException.php:19
+#, php-format
+msgid "No route matches \"%1$s/%2$s/%3$s\"."
+msgstr ""
+
+#: ../src/Http/Kernel.php:132
+#, php-format
+msgid "Route endpoint \"%s\" must define a controller namespace."
+msgstr ""
+
+#: ../src/Http/Kernel.php:261
+#, php-format
+msgid "Route action %1$s::%2$s() must return %3$s; %4$s returned."
+msgstr ""

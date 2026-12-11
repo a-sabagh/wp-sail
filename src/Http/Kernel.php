@@ -304,7 +304,7 @@ class Kernel
         }
 
         return new ViewResponse(
-            dirname(__DIR__, 2) . '/resources/views/error.php',
+            $this->error_view($status),
             $status,
             data: [
                 'body' => apply_filters(
@@ -313,6 +313,24 @@ class Kernel
                 ),
             ],
         );
+    }
+
+    /**
+     * The view that renders a given status. status with a page of its own gets it; 
+     * everything else falls back to the plain error view, 
+     *
+     * @param int $status HTTP status being rendered.
+     *
+     * @return string Absolute path to the view file.
+     */
+    protected function error_view(int $status): string
+    {
+        $views = dirname(__DIR__, 2) . '/resources/views/';
+
+        $view = apply_filters('wpsail_error_view', $views . $status . '.php', $status);
+
+        return is_string($view) && is_file($view) ? 
+            $view : $views . 'error.php';
     }
 
     /**
